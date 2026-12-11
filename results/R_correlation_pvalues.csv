@@ -1,0 +1,7 @@
+"","grain_yield_t_ha","days_to_flowering","plant_height_cm","anthracnose_1to9","grain_mold_1to9","kernel_wt_1000_g"
+"grain_yield_t_ha",0,0.063,0.57,0.00254,0.197,0.23
+"days_to_flowering",0.063,0,0.66,0.841,0.268,0.245
+"plant_height_cm",0.57,0.66,0,0.997,0.535,0.207
+"anthracnose_1to9",0.00254,0.841,0.997,0,0.515,0.418
+"grain_mold_1to9",0.197,0.268,0.535,0.515,0,0.314
+"kernel_wt_1000_g",0.23,0.245,0.207,0.418,0.314,0

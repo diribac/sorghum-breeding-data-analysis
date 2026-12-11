@@ -1,0 +1,7 @@
+,mean,std,min,max,CV_percent
+grain_yield_t_ha,5.765,1.025,3.46,8.55,17.775
+days_to_flowering,68.622,4.516,58.0,79.0,6.581
+plant_height_cm,122.628,15.114,82.0,151.0,12.325
+anthracnose_1to9,3.95,1.776,1.0,9.0,44.96
+grain_mold_1to9,3.978,1.513,1.0,8.0,38.043
+kernel_wt_1000_g,26.239,2.981,18.3,33.4,11.36
