@@ -1,5 +1,7 @@
 # Sorghum Breeding Data Analysis (R & Python)
 
+[![Run analysis](https://github.com/diribac/sorghum-breeding-data-analysis/actions/workflows/run-analysis.yml/badge.svg)](https://github.com/diribac/sorghum-breeding-data-analysis/actions/workflows/run-analysis.yml)
+
 A beginner-friendly, reproducible analysis of a **sorghum multi-environment yield trial**, written twice, once in **R** and once in **Python**, so the two languages can be compared line by line. Both scripts give identical results.
 
 > **Note:** the dataset is **simulated** for teaching. It mimics a typical sorghum breeding trial but contains no real breeding-program data.
@@ -47,10 +49,18 @@ A beginner-friendly, reproducible analysis of a **sorghum multi-environment yiel
 - **Yield and anthracnose were negatively correlated** (r = −0.64): susceptible entries lost yield.
 - **A breeding insight:** G08 had the highest mean yield but a high grain mold score (6), while G07 combined near-top yield with low anthracnose and grain mold. That makes G07 the more balanced selection.
 
+## 📈 Figures
+
+![Genotype x location interaction](figures/R_gxe_interaction.png)
+![Yield vs anthracnose](figures/R_yield_vs_anthracnose.png)
+![Correlation heatmap](figures/R_correlation_heatmap.png)
+![Yield by location](figures/R_yield_by_location.png)
+
 ## 📁 Repository structure
 
 ```
 sorghum-breeding-data-analysis/
+├── .github/workflows/run-analysis.yml   # automation
 ├── data/
 │   └── sorghum_met_trial.csv     # simulated trial data (180 plots)
 ├── R/
@@ -82,6 +92,10 @@ python python/sorghum_analysis.py
 ```
 
 Each script creates `results/` (CSV tables) and `figures/` (PNG plots). R outputs start with `R_` and Python outputs start with `py_`, so you can compare them.
+
+### ⚙️ Automated with GitHub Actions
+
+Every change to the code or data triggers [`.github/workflows/run-analysis.yml`](.github/workflows/run-analysis.yml). On GitHub's servers it runs both scripts and commits the updated `results/` and `figures/` back to the repository.
 
 ## 🧠 Notes for learners
 
